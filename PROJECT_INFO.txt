@@ -1,0 +1,7 @@
+Nombre: iDroid Legacy
+Application ID: dev.idroid.legacy
+minSdk: 21 (Android 5.0)
+targetSdk: 28
+Version: 1.0
+Tipo: aplicación de interfaz/demo independiente
+No es: emulador iOS / motor iDroid / instalador IPA

@@ -1,0 +1,15 @@
+iDROID LEGACY — CÓMO OBTENER EL APK
+
+No uses MConverter. No puede compilar el proyecto Android.
+
+1) Extrae este ZIP.
+2) Sube TODO el contenido de esta carpeta a un repositorio GitHub.
+   En la raíz deben verse: app/, .github/, build.gradle, settings.gradle.
+3) Abre Actions > Build iDroid Legacy APK.
+4) Cuando termine, entra a la ejecución y descarga el artefacto
+   iDroid-Legacy-debug-APK.
+5) Dentro está app-debug.apk.
+
+El workflow usa Java 17, Gradle 8.7 y Android SDK 35.
+minSdk 21 (Android 5.0). Compilar no garantiza funcionamiento en todos los
+dispositivos Android 5; el APK generado aún debe probarse en el teléfono.
